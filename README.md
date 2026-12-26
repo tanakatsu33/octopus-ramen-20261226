@@ -1,0 +1,5 @@
+[![make.fun · u-bryanphan-eight-arms-one-ramen-pot-918097a0](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/tanakatsu33/octopus-ramen-20261226/rank.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/tanakatsu33/octopus-ramen-20261226/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+
+A focused octopus chef in a headband works all eight arms at once in a warm ramen kitchen. `main.ts` validates `entry.png` (size, PNG signature, IHDR, dimensions) and copies it unchanged to `$MAKEFUN_OUTPUT_DIR/entry.png`, defaulting to `/output/entry.png`.
